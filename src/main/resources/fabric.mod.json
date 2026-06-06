@@ -1,0 +1,37 @@
+{
+	"schemaVersion": 1,
+	"id": "test-rpg-mod",
+	"version": "${version}",
+	"name": "Test RPG Mod",
+	"description": "Test RPG mod, first Wrtgvr's mod",
+	"authors": [
+		"Wrtgvr"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "MIT",
+	"icon": "assets/test-rpg-mod/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+		  "net.wrtgvr.testrpgmod.TestRPGMod"
+		],
+		"fabric-datagen": [
+		  "net.wrtgvr.testrpgmod.TestRPGModDataGenerator"
+		],
+		"client": [
+			"net.wrtgvr.testrpgmod.TestRPGModClient"
+		]
+	},
+	"mixins": [
+		"test-rpg-mod.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
